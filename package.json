@@ -52,7 +52,7 @@
     "prettier": "3.10.3",
     "reflect-metadata": "0.2.2",
     "release-it": "21.3.0",
-    "rimraf": "6.1.5",
+    "rimraf": "6.1.6",
     "supertest": "^7.0.0",
     "ts-jest": "29.4.15",
     "typescript": "5.9.3"
