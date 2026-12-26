@@ -54,7 +54,7 @@
     "release-it": "21.3.0",
     "rimraf": "6.1.6",
     "supertest": "^7.0.0",
-    "ts-jest": "29.4.15",
+    "ts-jest": "29.4.16",
     "typescript": "5.9.3"
   },
   "lint-staged": {
